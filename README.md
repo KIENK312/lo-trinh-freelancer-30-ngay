@@ -19,3 +19,8 @@ Tự chủ job landing page / web giới thiệu cấp nhỏ sau 30 ngày.
 * Javascript và Form đăng ký
 * SEO GA4, Search Console
 * Báo giá và trả lời khách
+## quy tắc học
+* Mỗi ngày có bằng chứng: link, ảnh chụp kết quả bài tập
+* Không đưa mật khẩu, khóa API trên github
+* đọc git diff trước khi commit 
+* Kẹt quá 30 phút thì kèm ảnh lỗi
