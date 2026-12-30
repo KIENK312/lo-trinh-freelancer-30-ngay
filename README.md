@@ -30,3 +30,4 @@ Tự chủ job landing page / web giới thiệu cấp nhỏ sau 30 ngày.
 * ICMM: https://icmm-web.netlify.app/
 * Cây Cảnh Mini và Sen Đá: https://cay-canh-mini-sen-da.netlify.app/
 
+Tự chủ job landing page / web giới thiệu cấp nhỏ sau 30 ngày học thực hành mỗi ngày.
