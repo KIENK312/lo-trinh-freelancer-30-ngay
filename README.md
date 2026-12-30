@@ -17,7 +17,7 @@ Tự chủ job landing page / web giới thiệu cấp nhỏ sau 30 ngày.
 * Git/Github và deploy Netlify
 * Responsive trên điện thoại
 * Javascript và Form đăng ký
-* SEO GA4, Search Console
+* SEO GA4, Search ConsoleTự chủ job landing page / web giới thiệu cấp nhỏ trong 30 ngày, bắt đầu từ Git và deploy.
 * Báo giá và trả lời khách
 ## quy tắc học
 * Mỗi ngày có bằng chứng: link, ảnh chụp kết quả bài tập
@@ -30,3 +30,5 @@ Tự chủ job landing page / web giới thiệu cấp nhỏ sau 30 ngày.
 * ICMM: https://icmm-web.netlify.app/
 * Cây Cảnh Mini và Sen Đá: https://cay-canh-mini-sen-da.netlify.app/
 
+
+Tự chủ job landing page / web giới thiệu cấp nhỏ trong 30 ngày, bắt đầu từ Git và deploy.
